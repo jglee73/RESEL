@@ -1,0 +1,34 @@
+
+# ONLINE TEST: Host 주도 Online
+> S1F13/14       
+> S1F17/18
+< S6F11/12       // CEID=2(LOCAL) 또는 CEID=3(REMOTE)
+
+# ONLINE TEST: 설비 주도 Online
+< S1F13/14       
+< S1F1/2
+< S6F11/12       // CEID=2(LOCAL) 또는 CEID=3(REMOTE)
+
+# TRACE TEST
+> S1F11/12
+> S2F23/24
+< S6F1/2 
+
+# ALARM TEST
+> S5F5/6  
+> S5F3/4
+> S5F7/8   
+< S5F1/2
+
+# CEID TEST
+> S2F33/34       // Define Report
+> S2F35/36       // Link Event Report
+> S6F17/18       // Annotated Event Report Request
+< S6F11/12
+
+# ECID TEST
+> S2F29/30 
+> S2F13/14
+> S2F15/16       // New Equipment Constant Send
+> S2F13/14
+
